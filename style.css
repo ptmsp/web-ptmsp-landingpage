@@ -1,0 +1,281 @@
+/* Custom CSS for PT Mitra Semesta Persada */
+
+/* Styling Tombol WhatsApp Melayang + Animasi Denyut */
+.whatsapp-floating-btn {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #fff !important;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+    text-decoration: none !important; /* Menghilangkan underline */
+    
+    /* Memicu animasi denyut secara terus-menerus */
+    animation: whatsapp-pulse 2s infinite; 
+}
+
+/* Efek Hover (Saat Kursor Di atas Tombol) */
+.whatsapp-floating-btn:hover {
+    text-decoration: none !important; /* Memastikan tidak ada underline saat di-hover */
+    background-color: #128c7e; /* Berubah menjadi warna hijau gelap WhatsApp */
+    color: #fff !important;
+    transform: scale(1.1) rotate(10deg); /* Ukuran membesar sedikit + sedikit berputar */
+    box-shadow: 0 8px 25px rgba(18, 140, 126, 0.5);
+}
+
+/* Animasi Denyut (Pulse Effect) */
+@keyframes whatsapp-pulse {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Penyesuaian untuk Layar HP (Mobile) */
+@media (max-width: 768px) {
+    .whatsapp-floating-btn {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 28px;
+    }
+}
+
+/* CSS untuk Ikon Sosmed Lingkaran Berwarna */
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    /* Sesuaikan ukuran lingkaran */
+    height: 60px;
+    /* Sesuaikan ukuran lingkaran */
+    border-radius: 50%;
+    margin: 0 10px;
+    /* Jarak antar ikon */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    /* Hapus garis bawah */
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+    /* Efek zoom saat hover */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    /* Bayangan saat hover */
+}
+
+/* Pastikan ikon di dalamnya berwarna putih dan ukurannya pas */
+.social-icons a i {
+    color: #fff;
+    font-size: 24px;
+    /* Sesuaikan ukuran ikon di dalam */
+    margin: 0;
+}
+
+/* Warna Identik Masing-masing Sosmed */
+.social-icons a.facebook {
+    background-color: #3b5998;
+}
+
+.social-icons a.twitter {
+    background-color: #1da1f2;
+}
+
+.social-icons a.linkedin {
+    background-color: #0077b5;
+}
+
+.social-icons a.instagram {
+    /* Instagram menggunakan gradient */
+    background: dimgray;
+    /* Fallback warna */
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+/* Color Palette Variables */
+:root {
+    --tosca-green: #20c997;
+    --sea-blue: #17a2b8;
+    --maroon: #dc3545;
+    --dark-primary: #0056b3;
+}
+
+/* General Body Styling */
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Navigation Bar */
+.navbar {
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--tosca-green) !important;
+    letter-spacing: -1px;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #444 !important;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    padding: 0.5rem 1rem !important;
+}
+
+.nav-link:hover {
+    color: var(--tosca-green) !important;
+}
+
+/* Full Height & Centering Logic */
+.full-height-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 100px 0;
+}
+
+.parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parallax-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.parallax-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+/* Typography Enhancements */
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.display-3 {
+    font-size: 4.5rem;
+    letter-spacing: -2px;
+}
+
+@media (max-width: 768px) {
+    .display-3 {
+        font-size: 3rem;
+    }
+
+    .parallax-bg {
+        background-attachment: scroll;
+        /* Disable parallax on mobile for performance */
+    }
+}
+
+/* Services Section */
+#services .card {
+    border-radius: 15px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#services .card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+#services .text-primary {
+    color: var(--sea-blue) !important;
+}
+
+/* Testimonials */
+#testimonials .card {
+    background: #fff;
+}
+
+.carousel-indicators li {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 8px;
+}
+
+/* CTA Section */
+#cta .btn-light {
+    color: var(--maroon);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+#cta .btn-light:hover {
+    transform: scale(1.05);
+    background: #f8f9fa;
+}
+
+/* Contact Section */
+#contact .form-control {
+    border-radius: 10px;
+    border: 2px solid #eee;
+    padding: 1.5rem 1rem;
+}
+
+#contact .form-control:focus {
+    border-color: var(--tosca-green);
+    box-shadow: none;
+}
+
+#contact .btn-primary {
+    background-color: var(--tosca-green);
+    border-color: var(--tosca-green);
+    padding: 1rem;
+    font-weight: 700;
+}
+
+#contact .btn-primary:hover {
+    background-color: #1ba37a;
+    border-color: #1ba37a;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #eee;
+}
